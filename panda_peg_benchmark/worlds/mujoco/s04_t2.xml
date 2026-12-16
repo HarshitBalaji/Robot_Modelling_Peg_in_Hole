@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="panda scene">
+  <include file="panda_ros.xml" />
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0" />
+    <rgba haze="0.15 0.25 0.35 1" />
+    <global azimuth="120" elevation="-20" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072" />
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3" markrgb="0.8 0.8 0.8" width="300" height="300" />
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2" />
+  </asset>
+  <worldbody>
+    <light pos="0 0 2" />
+    <light pos="0 0 1.5" dir="0 0 -1" directional="true" />
+    <geom name="floor" size="0 0 0.05" type="plane" material="groundplane" />
+    <body name="hole_fixture" pos="0.55 0.18 0.28" quat="6.12323399574e-17 1 0 0">
+      <geom name="wall_xp" pos="0.01755 0 0.0125" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="box" size="0.01245 0.03 0.0125" />
+      <geom name="wall_xm" pos="-0.01755 0 0.0125" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="box" size="0.01245 0.03 0.0125" />
+      <geom name="wall_yp" pos="0 0.01755 0.0125" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="box" size="0.0051 0.01245 0.0125" />
+      <geom name="wall_ym" pos="0 -0.01755 0.0125" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="box" size="0.0051 0.01245 0.0125" />
+      <geom name="backplate" pos="0 0 0.028" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="box" size="0.03 0.03 0.003" />
+    </body>
+    <body name="fixture_mount">
+      <geom name="column" type="box" pos="0.55 0.3 0.126" size="0.0175 0.0175 0.126" rgba="0.35 0.38 0.42 1" />
+      <geom name="crossbar" type="box" pos="0.55 0.246 0.252" size="0.012 0.054 0.009" rgba="0.35 0.38 0.42 1" />
+      <geom name="foot" type="box" pos="0.55 0.3 0.0125" size="0.06 0.06 0.0125" rgba="0.35 0.38 0.42 1" />
+    </body>
+    <body name="peg_pickup_stand">
+      <geom name="pickup_column" type="box" pos="0.306890352108 5.55239580248e-16 0.228640169275" size="0.009 0.009 0.228640169275" rgba="0.35 0.38 0.42 1" />
+      <geom name="pickup_top" type="box" pos="0.306890352108 5.55239580248e-16 0.458780338551" size="0.014 0.014 0.0015" rgba="0.35 0.38 0.42 1" />
+      <geom name="pickup_foot" type="box" pos="0.306890352108 5.55239580248e-16 0.0125" size="0.05 0.05 0.0125" rgba="0.35 0.38 0.42 1" />
+    </body>
+    <body name="benchmark_peg" pos="0.306890352108 5.42678863648e-16 0.480280338551" quat="-3.14017987404e-16 1 -9.18301275528e-07 7.15936852685e-17">
+      <freejoint name="benchmark_peg_free" />
+      <inertial pos="0 0 0" mass="0.02" diaginertia="2.83333333333e-06 2.83333333333e-06 3.33333333333e-07" />
+      <geom name="benchmark_peg_geom" type="box" size="0.005 0.005 0.02" rgba="0.95 0.55 0.12 1" friction="0.5 0.005 0.0001" margin="0" gap="0" />
+      <site name="benchmark_peg_tip" pos="0 0 0.02" size=".001" rgba="1 0 0 1" />
+    </body>
+  </worldbody>
+  <equality>
+    <weld name="peg_attachment" body1="hand" body2="benchmark_peg" relpose="0 0 0.11 1 0 0 0" solref="0.002 1" solimp="0.99 0.999 0.0001" />
+  </equality>
+</mujoco>

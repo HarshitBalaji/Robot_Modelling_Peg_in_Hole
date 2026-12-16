@@ -1,0 +1,25 @@
+s01_t1 reachable (offline)
+s01_t2 reachable (offline)
+s01_t3 reachable (offline)
+s02_t1 reachable (offline)
+s02_t2 reachable (offline)
+s02_t3 reachable (offline)
+s03_t1 reachable (offline)
+s03_t2 reachable (offline)
+s04_t1 reachable (offline)
+s04_t2 reachable (offline)
+s04_t3 reachable (offline)
+s05_t1 reachable (offline)
+s05_t2 reachable (offline)
+s06_t1 reachable (offline)
+s06_t2 reachable (offline)
+s07_t1 reachable (offline)
+s07_t2 reachable (offline)
+s08_t1 reachable (offline)
+s08_t2 reachable (offline)
+
+Offline FK corrected for fer_joint8 0.107 m flange offset; the URDF and MJCF home hand poses agree within numerical precision.
+38/38 staged native files: asset references and XML parsing passed.
+MuJoCo temporary keyframe: 16 qpos, 8 controls, all 19 cases.
+Python syntax and package XML passed. Original planning URDF copied byte-for-byte; all original src files verified unchanged.
+ROS/C++ build, native simulator parser and live simulation not tested.

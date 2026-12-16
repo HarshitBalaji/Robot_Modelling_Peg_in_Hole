@@ -1,0 +1,3897 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="benchmark">
+    <gravity>0 0 -9.81</gravity>
+    <physics name="benchmark" type="dart">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <light name="sun" type="directional">
+      <direction>-0.4 0.2 -1</direction>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <cast_shadows>true</cast_shadows>
+    </light>
+    <scene>
+      <ambient>0.6 0.6 0.6 1</ambient>
+      <background>0.8 0.85 0.9 1</background>
+    </scene>
+    <model name="ground">
+      <static>true</static>
+      <link name="link">
+        <collision name="floor_collision">
+          <pose>0 0 -0.025 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>4 4 0.05</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="floor_visual">
+          <pose>0 0 -0.025 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>4 4 0.05</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.55 0.58 0.60 1</ambient>
+            <diffuse>0.55 0.58 0.60 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="hole_fixture">
+      <static>true</static>
+      <pose>0.55 0.18 0.28 3.14159265359 0 0</pose>
+      <link name="link">
+        <collision name="wall_0_000_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_000.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_000_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_000.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_001_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_001.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_001_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_001.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_002_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_002.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_002_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_002.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_003_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_003.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_003_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_003.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_004_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_004.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_004_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_004.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_005_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_005.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_005_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_005.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_006_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_006.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_006_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_006.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_007_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_007.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_007_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_007.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_008_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_008.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_008_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_008.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_009_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_009.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_009_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_009.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_010_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_010.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_010_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_010.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_011_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_011.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_011_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_011.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_012_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_012.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_012_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_012.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_013_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_013.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_013_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_013.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_014_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_014.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_014_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_014.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_015_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_015.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_015_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_015.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_016_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_016.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_016_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_016.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_017_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_017.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_017_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_017.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_018_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_018.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_018_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_018.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_019_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_019.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_019_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_019.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_020_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_020.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_020_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_020.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_021_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_021.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_021_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_021.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_022_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_022.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_022_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_022.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_023_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_023.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_023_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_023.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_024_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_024.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_024_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_024.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_025_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_025.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_025_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_025.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_026_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_026.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_026_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_026.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_027_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_027.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_027_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_027.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_028_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_028.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_028_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_028.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_029_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_029.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_029_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_029.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_030_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_030.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_030_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_030.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_031_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_031.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_031_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_031.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_032_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_032.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_032_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_032.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_033_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_033.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_033_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_033.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_034_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_034.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_034_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_034.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_035_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_035.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_035_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_035.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_036_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_036.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_036_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_036.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_037_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_037.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_037_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_037.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_038_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_038.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_038_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_038.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_039_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_039.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_039_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_039.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_040_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_040.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_040_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_040.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_041_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_041.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_041_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_041.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_042_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_042.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_042_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_042.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_043_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_043.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_043_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_043.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_044_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_044.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_044_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_044.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_045_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_045.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_045_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_045.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_046_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_046.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_046_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_046.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_047_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_047.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_047_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_047.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_048_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_048.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_048_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_048.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_049_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_049.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_049_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_049.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_050_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_050.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_050_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_050.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_051_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_051.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_051_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_051.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_052_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_052.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_052_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_052.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_053_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_053.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_053_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_053.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_054_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_054.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_054_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_054.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_055_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_055.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_055_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_055.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_056_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_056.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_056_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_056.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_057_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_057.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_057_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_057.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_058_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_058.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_058_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_058.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_059_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_059.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_059_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_059.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_060_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_060.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_060_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_060.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_061_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_061.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_061_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_061.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_062_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_062.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_062_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_062.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_063_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_063.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_063_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_063.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_064_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_064.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_064_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_064.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_065_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_065.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_065_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_065.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_066_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_066.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_066_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_066.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_067_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_067.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_067_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_067.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_068_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_068.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_068_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_068.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_069_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_069.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_069_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_069.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_070_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_070.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_070_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_070.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_071_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_071.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_071_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_071.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_072_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_072.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_072_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_072.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_073_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_073.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_073_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_073.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_074_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_074.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_074_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_074.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_075_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_075.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_075_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_075.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_076_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_076.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_076_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_076.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_077_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_077.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_077_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_077.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_078_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_078.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_078_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_078.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_079_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_079.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_079_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_079.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_080_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_080.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_080_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_080.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_081_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_081.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_081_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_081.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_082_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_082.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_082_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_082.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_083_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_083.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_083_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_083.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_084_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_084.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_084_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_084.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_085_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_085.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_085_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_085.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_086_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_086.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_086_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_086.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_087_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_087.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_087_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_087.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_088_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_088.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_088_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_088.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_089_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_089.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_089_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_089.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_090_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_090.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_090_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_090.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_091_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_091.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_091_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_091.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_092_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_092.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_092_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_092.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_093_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_093.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_093_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_093.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_094_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_094.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_094_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_094.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_095_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_095.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_095_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_095.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_096_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_096.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_096_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_096.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_097_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_097.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_097_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_097.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_098_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_098.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_098_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_098.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_099_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_099.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_099_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_099.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_100_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_100.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_100_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_100.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_101_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_101.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_101_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_101.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_102_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_102.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_102_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_102.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_103_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_103.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_103_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_103.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_104_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_104.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_104_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_104.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_105_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_105.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_105_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_105.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_106_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_106.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_106_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_106.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_107_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_107.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_107_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_107.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_108_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_108.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_108_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_108.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_109_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_109.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_109_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_109.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_110_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_110.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_110_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_110.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_111_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_111.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_111_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_111.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_112_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_112.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_112_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_112.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_113_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_113.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_113_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_113.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_114_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_114.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_114_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_114.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_115_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_115.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_115_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_115.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_116_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_116.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_116_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_116.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_117_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_117.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_117_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_117.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_118_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_118.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_118_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_118.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_119_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_119.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_119_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_119.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_120_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_120.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_120_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_120.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_121_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_121.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_121_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_121.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_122_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_122.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_122_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_122.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_123_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_123.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_123_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_123.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_124_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_124.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_124_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_124.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_125_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_125.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_125_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_125.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_126_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_126.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_126_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_126.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="wall_0_127_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_127.stl</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="wall_0_127_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <uri>model://benchmark_meshes/circular_100um_ch0/wall_0_127.stl</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+        <collision name="backplate_collision">
+          <pose>0 0 0.028 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.06 0.06 0.006</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="backplate_visual">
+          <pose>0 0 0.028 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.06 0.06 0.006</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.12 0.40 0.85 1</ambient>
+            <diffuse>0.12 0.40 0.85 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="fixture_mount">
+      <static>true</static>
+      <link name="link">
+        <collision name="column_collision">
+          <pose>0.55 0.3 0.126 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.035 0.035 0.252</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="column_visual">
+          <pose>0.55 0.3 0.126 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.035 0.035 0.252</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.35 0.38 0.42 1</ambient>
+            <diffuse>0.35 0.38 0.42 1</diffuse>
+          </material>
+        </visual>
+        <collision name="crossbar_collision">
+          <pose>0.55 0.246 0.252 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.024 0.108 0.018</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="crossbar_visual">
+          <pose>0.55 0.246 0.252 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.024 0.108 0.018</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.35 0.38 0.42 1</ambient>
+            <diffuse>0.35 0.38 0.42 1</diffuse>
+          </material>
+        </visual>
+        <collision name="foot_collision">
+          <pose>0.55 0.3 0.0125 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.12 0.12 0.025</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="foot_visual">
+          <pose>0.55 0.3 0.0125 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.12 0.12 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.35 0.38 0.42 1</ambient>
+            <diffuse>0.35 0.38 0.42 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="peg_pickup_stand">
+      <static>true</static>
+      <link name="link">
+        <collision name="pickup_column_collision">
+          <pose>0.306890352108 5.55239580248e-16 0.228640169275 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.018 0.018 0.457280338551</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="pickup_column_visual">
+          <pose>0.306890352108 5.55239580248e-16 0.228640169275 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.018 0.018 0.457280338551</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.35 0.38 0.42 1</ambient>
+            <diffuse>0.35 0.38 0.42 1</diffuse>
+          </material>
+        </visual>
+        <collision name="pickup_top_collision">
+          <pose>0.306890352108 5.55239580248e-16 0.458780338551 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.028 0.028 0.003</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="pickup_top_visual">
+          <pose>0.306890352108 5.55239580248e-16 0.458780338551 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.028 0.028 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.35 0.38 0.42 1</ambient>
+            <diffuse>0.35 0.38 0.42 1</diffuse>
+          </material>
+        </visual>
+        <collision name="pickup_foot_collision">
+          <pose>0.306890352108 5.55239580248e-16 0.0125 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.1 0.1 0.025</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="pickup_foot_visual">
+          <pose>0.306890352108 5.55239580248e-16 0.0125 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.1 0.1 0.025</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.35 0.38 0.42 1</ambient>
+            <diffuse>0.35 0.38 0.42 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name="benchmark_peg">
+      <pose>0.306890352108 5.42678863648e-16 0.480280338551 -3.14159265359 0 -1.83660255115e-06</pose>
+      <link name="peg">
+        <inertial>
+          <mass>0.02</mass>
+          <inertia>
+            <ixx>2.791666666666667e-06</ixx>
+            <iyy>2.791666666666667e-06</iyy>
+            <izz>2.5000000000000004e-07</izz>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyz>0</iyz>
+          </inertia>
+        </inertial>
+        <collision name="peg_collision">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.005</radius>
+              <length>0.04</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode>
+                <mu>0.5</mu>
+                <mu2>0.5</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name="peg_visual">
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.005</radius>
+              <length>0.04</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>1 0.45 0.05 1</ambient>
+            <diffuse>1 0.45 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

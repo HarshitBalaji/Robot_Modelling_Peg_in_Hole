@@ -1,0 +1,297 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="panda scene">
+  <include file="panda_ros.xml" />
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0" />
+    <rgba haze="0.15 0.25 0.35 1" />
+    <global azimuth="120" elevation="-20" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072" />
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3" markrgb="0.8 0.8 0.8" width="300" height="300" />
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2" />
+    <mesh name="wall_0_000" file="benchmark_meshes/circular_-250um_ch0/wall_0_000.stl" />
+    <mesh name="wall_0_001" file="benchmark_meshes/circular_-250um_ch0/wall_0_001.stl" />
+    <mesh name="wall_0_002" file="benchmark_meshes/circular_-250um_ch0/wall_0_002.stl" />
+    <mesh name="wall_0_003" file="benchmark_meshes/circular_-250um_ch0/wall_0_003.stl" />
+    <mesh name="wall_0_004" file="benchmark_meshes/circular_-250um_ch0/wall_0_004.stl" />
+    <mesh name="wall_0_005" file="benchmark_meshes/circular_-250um_ch0/wall_0_005.stl" />
+    <mesh name="wall_0_006" file="benchmark_meshes/circular_-250um_ch0/wall_0_006.stl" />
+    <mesh name="wall_0_007" file="benchmark_meshes/circular_-250um_ch0/wall_0_007.stl" />
+    <mesh name="wall_0_008" file="benchmark_meshes/circular_-250um_ch0/wall_0_008.stl" />
+    <mesh name="wall_0_009" file="benchmark_meshes/circular_-250um_ch0/wall_0_009.stl" />
+    <mesh name="wall_0_010" file="benchmark_meshes/circular_-250um_ch0/wall_0_010.stl" />
+    <mesh name="wall_0_011" file="benchmark_meshes/circular_-250um_ch0/wall_0_011.stl" />
+    <mesh name="wall_0_012" file="benchmark_meshes/circular_-250um_ch0/wall_0_012.stl" />
+    <mesh name="wall_0_013" file="benchmark_meshes/circular_-250um_ch0/wall_0_013.stl" />
+    <mesh name="wall_0_014" file="benchmark_meshes/circular_-250um_ch0/wall_0_014.stl" />
+    <mesh name="wall_0_015" file="benchmark_meshes/circular_-250um_ch0/wall_0_015.stl" />
+    <mesh name="wall_0_016" file="benchmark_meshes/circular_-250um_ch0/wall_0_016.stl" />
+    <mesh name="wall_0_017" file="benchmark_meshes/circular_-250um_ch0/wall_0_017.stl" />
+    <mesh name="wall_0_018" file="benchmark_meshes/circular_-250um_ch0/wall_0_018.stl" />
+    <mesh name="wall_0_019" file="benchmark_meshes/circular_-250um_ch0/wall_0_019.stl" />
+    <mesh name="wall_0_020" file="benchmark_meshes/circular_-250um_ch0/wall_0_020.stl" />
+    <mesh name="wall_0_021" file="benchmark_meshes/circular_-250um_ch0/wall_0_021.stl" />
+    <mesh name="wall_0_022" file="benchmark_meshes/circular_-250um_ch0/wall_0_022.stl" />
+    <mesh name="wall_0_023" file="benchmark_meshes/circular_-250um_ch0/wall_0_023.stl" />
+    <mesh name="wall_0_024" file="benchmark_meshes/circular_-250um_ch0/wall_0_024.stl" />
+    <mesh name="wall_0_025" file="benchmark_meshes/circular_-250um_ch0/wall_0_025.stl" />
+    <mesh name="wall_0_026" file="benchmark_meshes/circular_-250um_ch0/wall_0_026.stl" />
+    <mesh name="wall_0_027" file="benchmark_meshes/circular_-250um_ch0/wall_0_027.stl" />
+    <mesh name="wall_0_028" file="benchmark_meshes/circular_-250um_ch0/wall_0_028.stl" />
+    <mesh name="wall_0_029" file="benchmark_meshes/circular_-250um_ch0/wall_0_029.stl" />
+    <mesh name="wall_0_030" file="benchmark_meshes/circular_-250um_ch0/wall_0_030.stl" />
+    <mesh name="wall_0_031" file="benchmark_meshes/circular_-250um_ch0/wall_0_031.stl" />
+    <mesh name="wall_0_032" file="benchmark_meshes/circular_-250um_ch0/wall_0_032.stl" />
+    <mesh name="wall_0_033" file="benchmark_meshes/circular_-250um_ch0/wall_0_033.stl" />
+    <mesh name="wall_0_034" file="benchmark_meshes/circular_-250um_ch0/wall_0_034.stl" />
+    <mesh name="wall_0_035" file="benchmark_meshes/circular_-250um_ch0/wall_0_035.stl" />
+    <mesh name="wall_0_036" file="benchmark_meshes/circular_-250um_ch0/wall_0_036.stl" />
+    <mesh name="wall_0_037" file="benchmark_meshes/circular_-250um_ch0/wall_0_037.stl" />
+    <mesh name="wall_0_038" file="benchmark_meshes/circular_-250um_ch0/wall_0_038.stl" />
+    <mesh name="wall_0_039" file="benchmark_meshes/circular_-250um_ch0/wall_0_039.stl" />
+    <mesh name="wall_0_040" file="benchmark_meshes/circular_-250um_ch0/wall_0_040.stl" />
+    <mesh name="wall_0_041" file="benchmark_meshes/circular_-250um_ch0/wall_0_041.stl" />
+    <mesh name="wall_0_042" file="benchmark_meshes/circular_-250um_ch0/wall_0_042.stl" />
+    <mesh name="wall_0_043" file="benchmark_meshes/circular_-250um_ch0/wall_0_043.stl" />
+    <mesh name="wall_0_044" file="benchmark_meshes/circular_-250um_ch0/wall_0_044.stl" />
+    <mesh name="wall_0_045" file="benchmark_meshes/circular_-250um_ch0/wall_0_045.stl" />
+    <mesh name="wall_0_046" file="benchmark_meshes/circular_-250um_ch0/wall_0_046.stl" />
+    <mesh name="wall_0_047" file="benchmark_meshes/circular_-250um_ch0/wall_0_047.stl" />
+    <mesh name="wall_0_048" file="benchmark_meshes/circular_-250um_ch0/wall_0_048.stl" />
+    <mesh name="wall_0_049" file="benchmark_meshes/circular_-250um_ch0/wall_0_049.stl" />
+    <mesh name="wall_0_050" file="benchmark_meshes/circular_-250um_ch0/wall_0_050.stl" />
+    <mesh name="wall_0_051" file="benchmark_meshes/circular_-250um_ch0/wall_0_051.stl" />
+    <mesh name="wall_0_052" file="benchmark_meshes/circular_-250um_ch0/wall_0_052.stl" />
+    <mesh name="wall_0_053" file="benchmark_meshes/circular_-250um_ch0/wall_0_053.stl" />
+    <mesh name="wall_0_054" file="benchmark_meshes/circular_-250um_ch0/wall_0_054.stl" />
+    <mesh name="wall_0_055" file="benchmark_meshes/circular_-250um_ch0/wall_0_055.stl" />
+    <mesh name="wall_0_056" file="benchmark_meshes/circular_-250um_ch0/wall_0_056.stl" />
+    <mesh name="wall_0_057" file="benchmark_meshes/circular_-250um_ch0/wall_0_057.stl" />
+    <mesh name="wall_0_058" file="benchmark_meshes/circular_-250um_ch0/wall_0_058.stl" />
+    <mesh name="wall_0_059" file="benchmark_meshes/circular_-250um_ch0/wall_0_059.stl" />
+    <mesh name="wall_0_060" file="benchmark_meshes/circular_-250um_ch0/wall_0_060.stl" />
+    <mesh name="wall_0_061" file="benchmark_meshes/circular_-250um_ch0/wall_0_061.stl" />
+    <mesh name="wall_0_062" file="benchmark_meshes/circular_-250um_ch0/wall_0_062.stl" />
+    <mesh name="wall_0_063" file="benchmark_meshes/circular_-250um_ch0/wall_0_063.stl" />
+    <mesh name="wall_0_064" file="benchmark_meshes/circular_-250um_ch0/wall_0_064.stl" />
+    <mesh name="wall_0_065" file="benchmark_meshes/circular_-250um_ch0/wall_0_065.stl" />
+    <mesh name="wall_0_066" file="benchmark_meshes/circular_-250um_ch0/wall_0_066.stl" />
+    <mesh name="wall_0_067" file="benchmark_meshes/circular_-250um_ch0/wall_0_067.stl" />
+    <mesh name="wall_0_068" file="benchmark_meshes/circular_-250um_ch0/wall_0_068.stl" />
+    <mesh name="wall_0_069" file="benchmark_meshes/circular_-250um_ch0/wall_0_069.stl" />
+    <mesh name="wall_0_070" file="benchmark_meshes/circular_-250um_ch0/wall_0_070.stl" />
+    <mesh name="wall_0_071" file="benchmark_meshes/circular_-250um_ch0/wall_0_071.stl" />
+    <mesh name="wall_0_072" file="benchmark_meshes/circular_-250um_ch0/wall_0_072.stl" />
+    <mesh name="wall_0_073" file="benchmark_meshes/circular_-250um_ch0/wall_0_073.stl" />
+    <mesh name="wall_0_074" file="benchmark_meshes/circular_-250um_ch0/wall_0_074.stl" />
+    <mesh name="wall_0_075" file="benchmark_meshes/circular_-250um_ch0/wall_0_075.stl" />
+    <mesh name="wall_0_076" file="benchmark_meshes/circular_-250um_ch0/wall_0_076.stl" />
+    <mesh name="wall_0_077" file="benchmark_meshes/circular_-250um_ch0/wall_0_077.stl" />
+    <mesh name="wall_0_078" file="benchmark_meshes/circular_-250um_ch0/wall_0_078.stl" />
+    <mesh name="wall_0_079" file="benchmark_meshes/circular_-250um_ch0/wall_0_079.stl" />
+    <mesh name="wall_0_080" file="benchmark_meshes/circular_-250um_ch0/wall_0_080.stl" />
+    <mesh name="wall_0_081" file="benchmark_meshes/circular_-250um_ch0/wall_0_081.stl" />
+    <mesh name="wall_0_082" file="benchmark_meshes/circular_-250um_ch0/wall_0_082.stl" />
+    <mesh name="wall_0_083" file="benchmark_meshes/circular_-250um_ch0/wall_0_083.stl" />
+    <mesh name="wall_0_084" file="benchmark_meshes/circular_-250um_ch0/wall_0_084.stl" />
+    <mesh name="wall_0_085" file="benchmark_meshes/circular_-250um_ch0/wall_0_085.stl" />
+    <mesh name="wall_0_086" file="benchmark_meshes/circular_-250um_ch0/wall_0_086.stl" />
+    <mesh name="wall_0_087" file="benchmark_meshes/circular_-250um_ch0/wall_0_087.stl" />
+    <mesh name="wall_0_088" file="benchmark_meshes/circular_-250um_ch0/wall_0_088.stl" />
+    <mesh name="wall_0_089" file="benchmark_meshes/circular_-250um_ch0/wall_0_089.stl" />
+    <mesh name="wall_0_090" file="benchmark_meshes/circular_-250um_ch0/wall_0_090.stl" />
+    <mesh name="wall_0_091" file="benchmark_meshes/circular_-250um_ch0/wall_0_091.stl" />
+    <mesh name="wall_0_092" file="benchmark_meshes/circular_-250um_ch0/wall_0_092.stl" />
+    <mesh name="wall_0_093" file="benchmark_meshes/circular_-250um_ch0/wall_0_093.stl" />
+    <mesh name="wall_0_094" file="benchmark_meshes/circular_-250um_ch0/wall_0_094.stl" />
+    <mesh name="wall_0_095" file="benchmark_meshes/circular_-250um_ch0/wall_0_095.stl" />
+    <mesh name="wall_0_096" file="benchmark_meshes/circular_-250um_ch0/wall_0_096.stl" />
+    <mesh name="wall_0_097" file="benchmark_meshes/circular_-250um_ch0/wall_0_097.stl" />
+    <mesh name="wall_0_098" file="benchmark_meshes/circular_-250um_ch0/wall_0_098.stl" />
+    <mesh name="wall_0_099" file="benchmark_meshes/circular_-250um_ch0/wall_0_099.stl" />
+    <mesh name="wall_0_100" file="benchmark_meshes/circular_-250um_ch0/wall_0_100.stl" />
+    <mesh name="wall_0_101" file="benchmark_meshes/circular_-250um_ch0/wall_0_101.stl" />
+    <mesh name="wall_0_102" file="benchmark_meshes/circular_-250um_ch0/wall_0_102.stl" />
+    <mesh name="wall_0_103" file="benchmark_meshes/circular_-250um_ch0/wall_0_103.stl" />
+    <mesh name="wall_0_104" file="benchmark_meshes/circular_-250um_ch0/wall_0_104.stl" />
+    <mesh name="wall_0_105" file="benchmark_meshes/circular_-250um_ch0/wall_0_105.stl" />
+    <mesh name="wall_0_106" file="benchmark_meshes/circular_-250um_ch0/wall_0_106.stl" />
+    <mesh name="wall_0_107" file="benchmark_meshes/circular_-250um_ch0/wall_0_107.stl" />
+    <mesh name="wall_0_108" file="benchmark_meshes/circular_-250um_ch0/wall_0_108.stl" />
+    <mesh name="wall_0_109" file="benchmark_meshes/circular_-250um_ch0/wall_0_109.stl" />
+    <mesh name="wall_0_110" file="benchmark_meshes/circular_-250um_ch0/wall_0_110.stl" />
+    <mesh name="wall_0_111" file="benchmark_meshes/circular_-250um_ch0/wall_0_111.stl" />
+    <mesh name="wall_0_112" file="benchmark_meshes/circular_-250um_ch0/wall_0_112.stl" />
+    <mesh name="wall_0_113" file="benchmark_meshes/circular_-250um_ch0/wall_0_113.stl" />
+    <mesh name="wall_0_114" file="benchmark_meshes/circular_-250um_ch0/wall_0_114.stl" />
+    <mesh name="wall_0_115" file="benchmark_meshes/circular_-250um_ch0/wall_0_115.stl" />
+    <mesh name="wall_0_116" file="benchmark_meshes/circular_-250um_ch0/wall_0_116.stl" />
+    <mesh name="wall_0_117" file="benchmark_meshes/circular_-250um_ch0/wall_0_117.stl" />
+    <mesh name="wall_0_118" file="benchmark_meshes/circular_-250um_ch0/wall_0_118.stl" />
+    <mesh name="wall_0_119" file="benchmark_meshes/circular_-250um_ch0/wall_0_119.stl" />
+    <mesh name="wall_0_120" file="benchmark_meshes/circular_-250um_ch0/wall_0_120.stl" />
+    <mesh name="wall_0_121" file="benchmark_meshes/circular_-250um_ch0/wall_0_121.stl" />
+    <mesh name="wall_0_122" file="benchmark_meshes/circular_-250um_ch0/wall_0_122.stl" />
+    <mesh name="wall_0_123" file="benchmark_meshes/circular_-250um_ch0/wall_0_123.stl" />
+    <mesh name="wall_0_124" file="benchmark_meshes/circular_-250um_ch0/wall_0_124.stl" />
+    <mesh name="wall_0_125" file="benchmark_meshes/circular_-250um_ch0/wall_0_125.stl" />
+    <mesh name="wall_0_126" file="benchmark_meshes/circular_-250um_ch0/wall_0_126.stl" />
+    <mesh name="wall_0_127" file="benchmark_meshes/circular_-250um_ch0/wall_0_127.stl" />
+  </asset>
+  <worldbody>
+    <light pos="0 0 2" />
+    <light pos="0 0 1.5" dir="0 0 -1" directional="true" />
+    <geom name="floor" size="0 0 0.05" type="plane" material="groundplane" />
+    <body name="hole_fixture" pos="0.55 0.18 0.28" quat="6.12323399574e-17 1 0 0">
+      <geom name="wall_0_000" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_000" />
+      <geom name="wall_0_001" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_001" />
+      <geom name="wall_0_002" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_002" />
+      <geom name="wall_0_003" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_003" />
+      <geom name="wall_0_004" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_004" />
+      <geom name="wall_0_005" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_005" />
+      <geom name="wall_0_006" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_006" />
+      <geom name="wall_0_007" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_007" />
+      <geom name="wall_0_008" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_008" />
+      <geom name="wall_0_009" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_009" />
+      <geom name="wall_0_010" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_010" />
+      <geom name="wall_0_011" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_011" />
+      <geom name="wall_0_012" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_012" />
+      <geom name="wall_0_013" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_013" />
+      <geom name="wall_0_014" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_014" />
+      <geom name="wall_0_015" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_015" />
+      <geom name="wall_0_016" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_016" />
+      <geom name="wall_0_017" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_017" />
+      <geom name="wall_0_018" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_018" />
+      <geom name="wall_0_019" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_019" />
+      <geom name="wall_0_020" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_020" />
+      <geom name="wall_0_021" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_021" />
+      <geom name="wall_0_022" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_022" />
+      <geom name="wall_0_023" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_023" />
+      <geom name="wall_0_024" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_024" />
+      <geom name="wall_0_025" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_025" />
+      <geom name="wall_0_026" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_026" />
+      <geom name="wall_0_027" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_027" />
+      <geom name="wall_0_028" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_028" />
+      <geom name="wall_0_029" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_029" />
+      <geom name="wall_0_030" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_030" />
+      <geom name="wall_0_031" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_031" />
+      <geom name="wall_0_032" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_032" />
+      <geom name="wall_0_033" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_033" />
+      <geom name="wall_0_034" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_034" />
+      <geom name="wall_0_035" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_035" />
+      <geom name="wall_0_036" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_036" />
+      <geom name="wall_0_037" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_037" />
+      <geom name="wall_0_038" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_038" />
+      <geom name="wall_0_039" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_039" />
+      <geom name="wall_0_040" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_040" />
+      <geom name="wall_0_041" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_041" />
+      <geom name="wall_0_042" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_042" />
+      <geom name="wall_0_043" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_043" />
+      <geom name="wall_0_044" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_044" />
+      <geom name="wall_0_045" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_045" />
+      <geom name="wall_0_046" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_046" />
+      <geom name="wall_0_047" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_047" />
+      <geom name="wall_0_048" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_048" />
+      <geom name="wall_0_049" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_049" />
+      <geom name="wall_0_050" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_050" />
+      <geom name="wall_0_051" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_051" />
+      <geom name="wall_0_052" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_052" />
+      <geom name="wall_0_053" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_053" />
+      <geom name="wall_0_054" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_054" />
+      <geom name="wall_0_055" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_055" />
+      <geom name="wall_0_056" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_056" />
+      <geom name="wall_0_057" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_057" />
+      <geom name="wall_0_058" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_058" />
+      <geom name="wall_0_059" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_059" />
+      <geom name="wall_0_060" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_060" />
+      <geom name="wall_0_061" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_061" />
+      <geom name="wall_0_062" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_062" />
+      <geom name="wall_0_063" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_063" />
+      <geom name="wall_0_064" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_064" />
+      <geom name="wall_0_065" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_065" />
+      <geom name="wall_0_066" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_066" />
+      <geom name="wall_0_067" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_067" />
+      <geom name="wall_0_068" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_068" />
+      <geom name="wall_0_069" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_069" />
+      <geom name="wall_0_070" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_070" />
+      <geom name="wall_0_071" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_071" />
+      <geom name="wall_0_072" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_072" />
+      <geom name="wall_0_073" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_073" />
+      <geom name="wall_0_074" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_074" />
+      <geom name="wall_0_075" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_075" />
+      <geom name="wall_0_076" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_076" />
+      <geom name="wall_0_077" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_077" />
+      <geom name="wall_0_078" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_078" />
+      <geom name="wall_0_079" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_079" />
+      <geom name="wall_0_080" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_080" />
+      <geom name="wall_0_081" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_081" />
+      <geom name="wall_0_082" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_082" />
+      <geom name="wall_0_083" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_083" />
+      <geom name="wall_0_084" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_084" />
+      <geom name="wall_0_085" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_085" />
+      <geom name="wall_0_086" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_086" />
+      <geom name="wall_0_087" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_087" />
+      <geom name="wall_0_088" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_088" />
+      <geom name="wall_0_089" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_089" />
+      <geom name="wall_0_090" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_090" />
+      <geom name="wall_0_091" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_091" />
+      <geom name="wall_0_092" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_092" />
+      <geom name="wall_0_093" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_093" />
+      <geom name="wall_0_094" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_094" />
+      <geom name="wall_0_095" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_095" />
+      <geom name="wall_0_096" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_096" />
+      <geom name="wall_0_097" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_097" />
+      <geom name="wall_0_098" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_098" />
+      <geom name="wall_0_099" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_099" />
+      <geom name="wall_0_100" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_100" />
+      <geom name="wall_0_101" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_101" />
+      <geom name="wall_0_102" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_102" />
+      <geom name="wall_0_103" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_103" />
+      <geom name="wall_0_104" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_104" />
+      <geom name="wall_0_105" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_105" />
+      <geom name="wall_0_106" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_106" />
+      <geom name="wall_0_107" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_107" />
+      <geom name="wall_0_108" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_108" />
+      <geom name="wall_0_109" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_109" />
+      <geom name="wall_0_110" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_110" />
+      <geom name="wall_0_111" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_111" />
+      <geom name="wall_0_112" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_112" />
+      <geom name="wall_0_113" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_113" />
+      <geom name="wall_0_114" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_114" />
+      <geom name="wall_0_115" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_115" />
+      <geom name="wall_0_116" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_116" />
+      <geom name="wall_0_117" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_117" />
+      <geom name="wall_0_118" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_118" />
+      <geom name="wall_0_119" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_119" />
+      <geom name="wall_0_120" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_120" />
+      <geom name="wall_0_121" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_121" />
+      <geom name="wall_0_122" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_122" />
+      <geom name="wall_0_123" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_123" />
+      <geom name="wall_0_124" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_124" />
+      <geom name="wall_0_125" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_125" />
+      <geom name="wall_0_126" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_126" />
+      <geom name="wall_0_127" pos="0 0 0" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="mesh" mesh="wall_0_127" />
+      <geom name="backplate" pos="0 0 0.028" rgba="0.12 0.40 0.85 1" friction="0.5 0.005 0.0001" margin="0" gap="0" type="box" size="0.03 0.03 0.003" />
+    </body>
+    <body name="fixture_mount">
+      <geom name="column" type="box" pos="0.55 0.3 0.126" size="0.0175 0.0175 0.126" rgba="0.35 0.38 0.42 1" />
+      <geom name="crossbar" type="box" pos="0.55 0.246 0.252" size="0.012 0.054 0.009" rgba="0.35 0.38 0.42 1" />
+      <geom name="foot" type="box" pos="0.55 0.3 0.0125" size="0.06 0.06 0.0125" rgba="0.35 0.38 0.42 1" />
+    </body>
+    <body name="peg_pickup_stand">
+      <geom name="pickup_column" type="box" pos="0.306890352108 5.55239580248e-16 0.228640169275" size="0.009 0.009 0.228640169275" rgba="0.35 0.38 0.42 1" />
+      <geom name="pickup_top" type="box" pos="0.306890352108 5.55239580248e-16 0.458780338551" size="0.014 0.014 0.0015" rgba="0.35 0.38 0.42 1" />
+      <geom name="pickup_foot" type="box" pos="0.306890352108 5.55239580248e-16 0.0125" size="0.05 0.05 0.0125" rgba="0.35 0.38 0.42 1" />
+    </body>
+    <body name="benchmark_peg" pos="0.306890352108 5.42678863648e-16 0.480280338551" quat="-3.14017987404e-16 1 -9.18301275528e-07 7.15936852685e-17">
+      <freejoint name="benchmark_peg_free" />
+      <inertial pos="0 0 0" mass="0.02" diaginertia="2.79166666667e-06 2.79166666667e-06 2.5e-07" />
+      <geom name="benchmark_peg_geom" type="cylinder" size="0.005 0.02" rgba="0.95 0.55 0.12 1" friction="0.5 0.005 0.0001" margin="0" gap="0" />
+      <site name="benchmark_peg_tip" pos="0 0 0.02" size=".001" rgba="1 0 0 1" />
+    </body>
+  </worldbody>
+  <equality>
+    <weld name="peg_attachment" body1="hand" body2="benchmark_peg" relpose="0 0 0.11 1 0 0 0" solref="0.002 1" solimp="0.99 0.999 0.0001" />
+  </equality>
+</mujoco>

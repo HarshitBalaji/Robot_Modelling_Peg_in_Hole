@@ -1,0 +1,932 @@
+s01_t1:
+  title: Aligned circular insertion
+  attachment: fixed
+  direction: downward
+  clearance: 0.001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: &id001
+  - 0.0
+  - 0.0
+  tilt_deg: &id002
+  - 0.0
+  - 0.0
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s01_t2:
+  title: Aligned circular insertion
+  attachment: fixed
+  direction: downward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s01_t3:
+  title: Aligned circular insertion
+  attachment: fixed
+  direction: downward
+  clearance: 0.0
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s02_t1:
+  title: Misaligned circular insertion
+  attachment: fixed
+  direction: downward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55015
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55015
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m:
+  - 0.00015
+  - 0.0
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s02_t2:
+  title: Misaligned circular insertion
+  attachment: fixed
+  direction: downward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.5497678741557434
+  - 0.18
+  - 0.31659898715350693
+  preapproach_xyz:
+  - 0.5497678741557434
+  - 0.18
+  - 0.3765989871535069
+  approach_quat_xyzw:
+  - 0.9999904807207345
+  - 2.6717563746274074e-19
+  - 0.004363309284746571
+  - 6.123175706962351e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg:
+  - 0.0
+  - 0.5
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s02_t3:
+  title: Misaligned circular insertion
+  attachment: fixed
+  direction: downward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.5498428741557434
+  - 0.18
+  - 0.31659898715350693
+  preapproach_xyz:
+  - 0.5498428741557434
+  - 0.18
+  - 0.3765989871535069
+  approach_quat_xyzw:
+  - 0.9999904807207345
+  - 2.6717563746274074e-19
+  - 0.004363309284746571
+  - 6.123175706962351e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m:
+  - 7.5e-05
+  - 0.0
+  tilt_deg:
+  - 0.0
+  - 0.5
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s03_t1:
+  title: Interference fit (negative control)
+  attachment: fixed
+  direction: downward
+  clearance: -5.0e-05
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s03_t2:
+  title: Interference fit (negative control)
+  attachment: fixed
+  direction: downward
+  clearance: -0.00025
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s04_t1:
+  title: Square insertion and axial rotation
+  attachment: fixed
+  direction: downward
+  clearance: 0.0001
+  shape: square
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s04_t2:
+  title: Square insertion and axial rotation
+  attachment: fixed
+  direction: downward
+  clearance: 0.0001
+  shape: square
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 0.9999904807207345
+  - -0.004363309284746571
+  - 2.6717563746274074e-19
+  - 6.123175706962351e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.5
+  chamfer_depth_m: 0.0
+s04_t3:
+  title: Square insertion and axial rotation
+  attachment: fixed
+  direction: downward
+  clearance: 0.0001
+  shape: square
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 0.9998476951563913
+  - -0.01745240643728351
+  - 1.0686516840418957e-18
+  - 6.122301397540666e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 2.0
+  chamfer_depth_m: 0.0
+s05_t1:
+  title: Horizontal insertion
+  attachment: fixed
+  direction: horizontal
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.54
+  - 0.0
+  - 0.5
+  fixture_quat_wxyz:
+  - 0.707106781187
+  - 0.0
+  - 0.707106781187
+  - 0.0
+  approach_xyz:
+  - 0.5034000000000001
+  - 0.0
+  - 0.49999999999999994
+  preapproach_xyz:
+  - 0.44340000000000007
+  - 0.0
+  - 0.49999999999999994
+  approach_quat_xyzw:
+  - 0.0
+  - 0.7071067811865475
+  - 0.0
+  - 0.7071067811865477
+  axis:
+  - 1.0
+  - 0.0
+  - 2.220446049250313e-16
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s05_t2:
+  title: Horizontal insertion
+  attachment: fixed
+  direction: horizontal
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.54
+  - 0.0
+  - 0.5
+  fixture_quat_wxyz:
+  - 0.707106781187
+  - 0.0
+  - 0.707106781187
+  - 0.0
+  approach_xyz:
+  - 0.5034000000000001
+  - 0.0
+  - 0.49984999999999996
+  preapproach_xyz:
+  - 0.44340000000000007
+  - 0.0
+  - 0.49984999999999996
+  approach_quat_xyzw:
+  - 0.0
+  - 0.7071067811865475
+  - 0.0
+  - 0.7071067811865477
+  axis:
+  - 1.0
+  - 0.0
+  - 2.220446049250313e-16
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m:
+  - 0.00015
+  - 0.0
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s06_t1:
+  title: Upward insertion
+  attachment: fixed
+  direction: upward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.4
+  - 0.0
+  - 0.49
+  fixture_quat_wxyz:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.4
+  - 0.0
+  - 0.45339999999999997
+  preapproach_xyz:
+  - 0.4
+  - 0.0
+  - 0.39339999999999997
+  approach_quat_xyzw:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+  axis:
+  - 0.0
+  - 0.0
+  - 1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s06_t2:
+  title: Upward insertion
+  attachment: fixed
+  direction: upward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.4
+  - 0.0
+  - 0.49
+  fixture_quat_wxyz:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.40015
+  - 0.0
+  - 0.45339999999999997
+  preapproach_xyz:
+  - 0.40015
+  - 0.0
+  - 0.39339999999999997
+  approach_quat_xyzw:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+  axis:
+  - 0.0
+  - 0.0
+  - 1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m:
+  - 0.00015
+  - 0.0
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s07_t1:
+  title: Chamfer guided insertion
+  attachment: fixed
+  direction: downward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.001
+s07_t2:
+  title: Chamfer guided insertion
+  attachment: fixed
+  direction: downward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.5505
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.5505
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m:
+  - 0.0005
+  - 0.0
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.001
+s08_t1:
+  title: Physical grasp (experimental)
+  attachment: grasped
+  direction: downward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m: *id001
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0
+s08_t2:
+  title: Physical grasp (experimental)
+  attachment: grasped
+  direction: downward
+  clearance: 0.0001
+  shape: circular
+  peg_center_xyz:
+  - 0.3068903521084138
+  - 5.426788636480758e-16
+  - 0.4802803385506411
+  peg_center_quat_wxyz:
+  - -3.14017987404e-16
+  - 1.0
+  - -9.18301275528e-07
+  - 7.15936852685e-17
+  fixture_xyz:
+  - 0.55
+  - 0.17999999999999997
+  - 0.27999999999999997
+  fixture_quat_wxyz:
+  - 6.12323399574e-17
+  - 1.0
+  - 0.0
+  - 0.0
+  approach_xyz:
+  - 0.55015
+  - 0.18
+  - 0.3166
+  preapproach_xyz:
+  - 0.55015
+  - 0.18
+  - 0.3766
+  approach_quat_xyzw:
+  - 1.0
+  - 0.0
+  - 0.0
+  - 6.123233995736766e-17
+  axis:
+  - 0.0
+  - -1.2246467991473532e-16
+  - -1.0
+  approach_distance: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  lateral_offset_m:
+  - 0.00015
+  - 0.0
+  tilt_deg: *id002
+  yaw_deg: 0.0
+  chamfer_depth_m: 0.0

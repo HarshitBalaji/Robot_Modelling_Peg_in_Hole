@@ -1,0 +1,7 @@
+geometry_msgs/Vector3 displacement
+float64 speed
+float64 step
+---
+bool success
+string message
+float64 fraction

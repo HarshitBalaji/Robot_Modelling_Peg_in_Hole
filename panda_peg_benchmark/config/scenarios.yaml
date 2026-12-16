@@ -1,0 +1,110 @@
+defaults:
+  shape: circular
+  size: 0.01
+  length: 0.04
+  mass: 0.02
+  peg_base: 0.09
+  fixture_width: 0.06
+  fixture_depth: 0.025
+  clearance: 0.0001
+  chamfer_depth: 0.0
+  segments: 128
+  direction: downward
+  attachment: fixed
+  lateral:
+  - 0.0
+  - 0.0
+  tilt:
+  - 0.0
+  - 0.0
+  yaw: 0.0
+  approach: 0.01
+  insertion_depth: 0.02
+  speed: 0.005
+  timestep: 0.001
+  friction: 0.5
+scenarios:
+  s01:
+    title: Aligned circular insertion
+    cases:
+      t1:
+        clearance: 0.001
+      t2:
+        clearance: 0.0001
+      t3:
+        clearance: 0.0
+  s02:
+    title: Misaligned circular insertion
+    cases:
+      t1:
+        lateral:
+        - 0.00015
+        - 0.0
+      t2:
+        tilt:
+        - 0.0
+        - 0.5
+      t3:
+        lateral:
+        - 7.5e-05
+        - 0.0
+        tilt:
+        - 0.0
+        - 0.5
+  s03:
+    title: Interference fit (negative control)
+    cases:
+      t1:
+        clearance: -5.0e-05
+      t2:
+        clearance: -0.00025
+  s04:
+    title: Square insertion and axial rotation
+    overrides:
+      shape: square
+    cases:
+      t1: {}
+      t2:
+        yaw: 0.5
+      t3:
+        yaw: 2.0
+  s05:
+    title: Horizontal insertion
+    overrides:
+      direction: horizontal
+    cases:
+      t1: {}
+      t2:
+        lateral:
+        - 0.00015
+        - 0.0
+  s06:
+    title: Upward insertion
+    overrides:
+      direction: upward
+    cases:
+      t1: {}
+      t2:
+        lateral:
+        - 0.00015
+        - 0.0
+  s07:
+    title: Chamfer guided insertion
+    overrides:
+      chamfer_depth: 0.001
+    cases:
+      t1: {}
+      t2:
+        lateral:
+        - 0.0005
+        - 0.0
+  s08:
+    title: Physical grasp (experimental)
+    overrides:
+      attachment: grasped
+    cases:
+      t1: {}
+      t2:
+        lateral:
+        - 0.00015
+        - 0.0
